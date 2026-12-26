@@ -15,8 +15,7 @@ Lovable, not by hand. With the [Lovable MCP](https://mcp.lovable.dev)
 connected, `send_message` asks Lovable to do it; otherwise ask the user to
 use the editor.
 
-- **Database.** Do not add or edit `supabase/migrations/` or `drizzle/`.
-  Ask Lovable to change the schema.
+- **Database.** The portfolio is frontend-only and does not use a database.
 - **Generated files.** Do not edit a file whose header says it is automatically
   generated.
 - **AI gateway.** Keep model calls on Lovable's gateway, and keep
@@ -32,4 +31,4 @@ use the editor.
 ## Portfolio architecture
 - Use the scaffolded React/TypeScript TanStack Start stack and file routing; it provides supported SSR and deployment while Vite remains the development tool.
 - Keep editable professional content in src/data and reusable presentation in src/components; this allows factual updates without duplicating UI.
-- Contact writes use a validated server function and private Lovable Cloud table; no public submission reads are allowed.
+- Contact submissions open a prefilled email draft in the visitor's email app.
