@@ -1,6 +1,6 @@
 export const profile = {
   name: 'Muhammed Shibil K', email: 'muthuppashibil@gmail.com', phone: '+971 55 652 3957', location: 'Al Ain, UAE', company: 'Exouzia',
-  linkedin: '', github: '', resume: '/resume/muhammed-shibil-k.pdf', photo: '/Selected%20photo%20(2).jpg',
+  linkedin: 'https://www.linkedin.com/in/muhammed-shibil-a34690330?trk=contact-info', github: 'https://github.com/Shibil9895', resume: '/resume/MUHD SHIBIL.pdf', photo: '/Selected%20photo%20(2).jpg',
   introduction: "I'm Muhammed Shibil K, a PHP Laravel Developer and Full-Stack Web Developer with experience in building web applications, managing databases, handling deployments, and coordinating development teams.",
   summary: 'Experienced PHP Laravel Developer with expertise in full-stack web development, MySQL, cPanel server management, and modern web technologies. Skilled in developing scalable and secure applications with strong knowledge of backend development, database optimization, MVC architecture, deployment, and server handling. Experienced in team leadership, project coordination, problem-solving, and delivering software solutions within deadlines.',
 };
